@@ -56,7 +56,7 @@ below:
 ```
 
 For more information on Event Bridge events, refer to 
-[the official documentation](https://docs.aws.amazon.com/lambda/latest/dg/services-cloudwatchevents.html).
+[the official documentation](https://docs.aws.amazon.com/lambda/latest/dg/with-eventbridge-scheduler.html).
 
 ## SNS Events
 

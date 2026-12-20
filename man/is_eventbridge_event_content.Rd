@@ -14,7 +14,7 @@ text invocation endpoint, as a character}
 logical
 }
 \description{
-See \url{https://docs.aws.amazon.com/lambda/latest/dg/services-cloudwatchevents.html}
+See \url{https://docs.aws.amazon.com/lambda/latest/dg/with-eventbridge-scheduler.html}
 for more information.
 }
 \keyword{internal}
