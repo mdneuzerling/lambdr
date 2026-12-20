@@ -618,7 +618,7 @@ associated resources they need, like Lambdas, Step Functions, and so on. It's
 an alternative to clicking around in the AWS Console and means that your stack
 can (theoretically) be rebuilt at any time with just a few commands.
 
-**First [install the CDK CLI](https://docs.aws.amazon.com/cdk/v2/guide/getting_started.html).**
+**First [install the CDK CLI](https://docs.aws.amazon.com/cdk/v2/guide/getting-started.html).**
 
 Once the CDK CLI is installed:
 

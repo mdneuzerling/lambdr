@@ -3,7 +3,8 @@
 #' See \url{https://docs.aws.amazon.com/lambda/latest/dg/with-sns.html}
 #' for more information.
 #'
-#' @param event_content
+#' @param event_content the content of the response received from querying the
+#'   text invocation endpoint, as a character
 #'
 #' @return logical
 #' @keywords internal

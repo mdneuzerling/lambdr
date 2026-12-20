@@ -1,3 +1,8 @@
+# lambdr 1.2.9
+
+* Updated some AWS documentation links to their new URLS.
+* Fixed empty parameter description in `is_sns_event_content`.
+
 # lambdr 1.2.8
 
 * Tests now require `webmockr` (>= 3.0.0).

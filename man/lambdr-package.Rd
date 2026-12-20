@@ -84,6 +84,11 @@ Useful links:
 \author{
 \strong{Maintainer}: David Neuzerling \email{david@neuzerling.com}
 
+Authors:
+\itemize{
+  \item David Neuzerling \email{david@neuzerling.com}
+}
+
 Other contributors:
 \itemize{
   \item James Goldie \email{me@jamesgoldie.dev} [contributor]
