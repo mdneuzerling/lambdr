@@ -1,3 +1,7 @@
+# lambdr 1.2.8
+
+* Tests now require `webmockr` (>= 3.0.0).
+
 # lambdr 1.2.7
 
 * Removed webmockr::RequestPattern from all unit tests.
