@@ -263,9 +263,20 @@ lambda_config <- function(handler = NULL,
       )
     },
     error = function(e) {
-      post_lambda_error(
-        e,
-        get_initialisation_error_endpoint(lambda$runtime_api)
+      tryCatch(
+        post_lambda_error(
+          e,
+          get_initialisation_error_endpoint(lambda$runtime_api)
+        ),
+        error = function(post_error) {
+          stop(
+            conditionMessage(e), "\n",
+            "Additionally, the AWS Lambda initialisation error endpoint ",
+            "could not be reached:\n",
+            conditionMessage(post_error),
+            call. = FALSE
+          )
+        }
       )
       stop(e)
     }

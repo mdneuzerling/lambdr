@@ -185,3 +185,16 @@ test_that("non function custom serialisers are caught", {
   expect_true(error_received)
 })
 
+test_that("original error is preserved when error endpoint is unreachable", {
+  webmockr::enable(quiet = TRUE)
+  withr::defer(webmockr::disable(quiet = TRUE))
+
+  expect_error(
+    basic_lambda_config(direct_handler = mtcars),
+    paste0(
+      "The handler function is not a function.*",
+      "initialisation error endpoint could not be reached"
+    )
+  )
+})
+
