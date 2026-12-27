@@ -1,3 +1,9 @@
+# lambdr 1.2.10
+
+* When `lambda_config` fails and the initialisation error endpoint can't be
+  reached, the original error message is now reported along with the connection
+  error (#42).
+
 # lambdr 1.2.9
 
 * Updated some AWS documentation links to their new URLS.
